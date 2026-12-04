@@ -1,0 +1,380 @@
+{
+ "also": [
+  {
+   "lead": "KYIV",
+   "region": "EUROPE",
+   "text": "Russian strikes kill 4 at a mall, the third straight day of attacks."
+  },
+  {
+   "lead": "ANKARA",
+   "region": "EUROPE",
+   "text": "Turkey hit by a 5.5 quake in Corum, felt in the capital; no deaths."
+  },
+  {
+   "lead": "BRUSSELS",
+   "region": "EUROPE",
+   "text": "EU boards a suspected Russian shadow-fleet tanker, a first."
+  },
+  {
+   "lead": "PARIS",
+   "region": "EUROPE",
+   "text": "Ex-Assad aide charged over the 2013 Ghouta sarin attacks."
+  },
+  {
+   "lead": "RIYADH",
+   "region": "MIDDLE EAST",
+   "text": "Houthi missile debris wounds 4 after an interception overhead."
+  },
+  {
+   "lead": "DAMASCUS",
+   "region": "MIDDLE EAST",
+   "text": "Syrian navy chief killed in a Houthi strike on a Saudi base."
+  },
+  {
+   "lead": "GAZA",
+   "region": "MIDDLE EAST",
+   "text": "Winter storm floods 20,000 tents; a five-year-old is killed."
+  },
+  {
+   "lead": "NEW DELHI",
+   "region": "SOUTH ASIA",
+   "text": "Rajya Sabha passes women's reservation bills 177-65."
+  },
+  {
+   "lead": "KATHMANDU",
+   "region": "SOUTH ASIA",
+   "text": "Nepal flood toll jumps to 5,366 as the missing are declared dead."
+  },
+  {
+   "lead": "DHAKA",
+   "region": "SOUTH ASIA",
+   "text": "Hasina delays her return; aide's execution claim is only a post."
+  },
+  {
+   "lead": "MUMBAI",
+   "region": "SOUTH ASIA",
+   "text": "Sensex falls a third straight day; RBI decision due today."
+  },
+  {
+   "lead": "ISLAMABAD",
+   "region": "SOUTH ASIA",
+   "text": "Pakistan PM Sharif visits Iran today for the ECO summit."
+  },
+  {
+   "lead": "NOUADHIBOU",
+   "region": "AFRICA",
+   "text": "Mauritania boat toll reaches 224; 171 of 395 aboard survived."
+  },
+  {
+   "lead": "NEW YORK",
+   "region": "AFRICA",
+   "text": "UN seeks $2.8bn as Horn famine warnings \"flash red\"."
+  },
+  {
+   "lead": "ABU DHABI",
+   "region": "MIDDLE EAST",
+   "text": "UAE quits the Sudan Quad \"with immediate effect\"."
+  },
+  {
+   "lead": "TOKYO",
+   "region": "EAST ASIA",
+   "text": "Yen hovers near 160 to the dollar as markets eye a Bessent call."
+  },
+  {
+   "lead": "GENEVA",
+   "region": "SPORT",
+   "text": "Gukesh draws Game 7 of the chess title match, trails 2.5-4.5."
+  },
+  {
+   "lead": "SINGAPORE",
+   "region": "SOUTHEAST ASIA",
+   "text": "Megaspeed, at the centre of the Nvidia probe, denies diversion."
+  },
+  {
+   "lead": "WASHINGTON",
+   "region": "NORTH AMERICA",
+   "text": "CFTC proposes prediction-market curbs; ads to minors banned."
+  },
+  {
+   "lead": "WASHINGTON",
+   "region": "NORTH AMERICA",
+   "text": "Senate passes a second Epstein files bill; now rests with Trump."
+  },
+  {
+   "lead": "TRENTON",
+   "region": "NORTH AMERICA",
+   "text": "New Jersey blocks Russian diesel tankers after port warnings."
+  },
+  {
+   "lead": "WASHINGTON",
+   "region": "NORTH AMERICA",
+   "text": "Trump backs Hegseth and denies a report he may sack him."
+  },
+  {
+   "lead": "LONDON",
+   "region": "SPORT",
+   "text": "Late drama: Chelsea and Liverpool win; Arsenal held 1-1."
+  },
+  {
+   "lead": "LOS ANGELES",
+   "region": "SPORT",
+   "text": "Doncic's 45-point triple-double lifts the Lakers."
+  },
+  {
+   "lead": "SAN SALVADOR",
+   "region": "LATIN AMERICA",
+   "text": "El Salvador win on penalties to reach the World Cup playoffs."
+  }
+ ],
+ "date": "FRIDAY, 4 DECEMBER 2026",
+ "datecheck": [
+  {
+   "date": "28 NOV",
+   "item": "LA M5.0 QUAKE, SAME ZONE"
+  },
+  {
+   "date": "2 DEC",
+   "item": "NOBEL CHAIR OUSTED"
+  },
+  {
+   "date": "3 DEC",
+   "item": "EL NINO 'STRONGEST ON RECORD'"
+  },
+  {
+   "date": "AIDE'S POST",
+   "item": "HASINA 'LIVE EXECUTION'"
+  },
+  {
+   "date": "NOT PROVEN",
+   "item": "'NVIDIA KNEW' ABOUT DIVERSION"
+  }
+ ],
+ "featured": [
+  {
+   "dx": 26,
+   "dy": 12,
+   "headline": "WALL ST MIXED; DOW STREAK ENDS",
+   "label": "S&P +0.06%",
+   "lat": 40.7,
+   "lon": -74.0,
+   "n": 4,
+   "region": "MARKETS",
+   "scene": "stocks",
+   "source": "AP; CNA",
+   "status": "REPORTED",
+   "summary": "S&P +0.06%, Nasdaq +0.34%, Dow -0.20%. Cyber stocks surge.",
+   "topic": "Stocks"
+  },
+  {
+   "headline": "TRUMP CALLS NOBEL 'RIGGED'",
+   "label": "OSLO",
+   "lat": 59.9,
+   "lon": 10.7,
+   "n": 5,
+   "region": "NORTH AMERICA",
+   "scene": "nobel",
+   "source": "Reuters; Geo",
+   "status": "CONFIRMED",
+   "summary": "Trump reacts to the Nobel chair's ouster, calling it rigged.",
+   "topic": "Nobel"
+  },
+  {
+   "headline": "163 VESSELS REDIRECTED",
+   "label": "163",
+   "lat": 26.5,
+   "lon": 56.3,
+   "n": 6,
+   "region": "MIDDLE EAST",
+   "scene": "hormuz",
+   "source": "CBS; CENTCOM",
+   "status": "OFFICIAL",
+   "summary": "CENTCOM: the Hormuz blockade has redirected 163 vessels.",
+   "topic": "Blockade"
+  },
+  {
+   "headline": "VATICAN ABUSE REPORT OUT",
+   "label": "192 PAGES",
+   "lat": 41.9,
+   "lon": 12.45,
+   "n": 7,
+   "region": "EUROPE",
+   "scene": "vatican",
+   "source": "AP; Al Jazeera",
+   "status": "CONFIRMED",
+   "summary": "192-page report finds abuse by superiors; 24,000 cases.",
+   "topic": "Church"
+  },
+  {
+   "headline": "EISENKOT: READY TO FORM GOVERNMENT",
+   "label": "READY",
+   "lat": 31.77,
+   "lon": 35.2,
+   "n": 8,
+   "region": "MIDDLE EAST",
+   "scene": "knesset",
+   "source": "NDTV",
+   "status": "REPORTED",
+   "summary": "Eisenkot's party says it can form a new Israeli government.",
+   "topic": "Israel"
+  },
+  {
+   "headline": "DUTERTE TO TAKE THE STAND",
+   "label": "FRIDAY",
+   "lat": 14.6,
+   "lon": 121.0,
+   "n": 9,
+   "region": "SOUTHEAST ASIA",
+   "scene": "court",
+   "source": "Arab News",
+   "status": "REPORTED",
+   "summary": "Duterte due to testify at her impeachment trial Friday.",
+   "topic": "Trial"
+  },
+  {
+   "headline": "ADDO-CARR JOINS WESTS TIGERS",
+   "label": "2 YEARS",
+   "lat": -33.87,
+   "lon": 151.2,
+   "n": 10,
+   "region": "OCEANIA",
+   "scene": "rugby",
+   "source": "Wests Tigers",
+   "status": "OFFICIAL",
+   "summary": "Addo-Carr, 31, signs a two-year Tigers deal to end 2028.",
+   "topic": "Rugby league"
+  },
+  {
+   "headline": "BITCOIN DEVS PLAN POST-QUANTUM FIX",
+   "label": "BIP-360",
+   "lat": 37.77,
+   "lon": -122.4,
+   "n": 11,
+   "region": "TECH",
+   "scene": "quantum",
+   "source": "CoinDesk",
+   "status": "REPORTED",
+   "summary": "Nine devs sign a post-quantum signature plan for Jan 2027.",
+   "topic": "Crypto security"
+  },
+  {
+   "headline": "RENESAS BUYS SHARP PLANT",
+   "label": "AI CHIPS",
+   "lat": 35.68,
+   "lon": 139.69,
+   "n": 12,
+   "region": "EAST ASIA",
+   "scene": "fab",
+   "source": "Nikkei Asia",
+   "status": "REPORTED",
+   "summary": "Renesas to buy Sharp's old LCD plant for AI server chips.",
+   "topic": "Chips"
+  },
+  {
+   "dx": -20,
+   "dy": 8,
+   "headline": "TRUMP SIGNS ENERGY LAW",
+   "label": "SIGNED",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 13,
+   "region": "NORTH AMERICA",
+   "scene": "energy",
+   "source": "Straits Times",
+   "status": "REPORTED",
+   "summary": "Trump signs a law to speed up energy projects.",
+   "topic": "Energy"
+  }
+ ],
+ "footer_sources": "Reuters, AP, AFP, Al Jazeera, WSJ, CBS, CoinDesk, The Block, Nikkei Asia, USGS, UN, Straits Times, NDTV, Arab News",
+ "heroes": [
+  {
+   "headline": "HUANG ADMITS CHIPS SMUGGLED TO CHINA",
+   "label": "UNDER OATH",
+   "lat": 38.9,
+   "lon": -77.0,
+   "n": 1,
+   "region": "NORTH AMERICA",
+   "scene": "senate",
+   "source": "Reuters; Al Jazeera; WSJ",
+   "status": "CONFIRMED",
+   "summary": "Nvidia chief Jensen Huang tells the US Senate under oath that computers with his AI chips are being smuggled to China.",
+   "topic": "TECH"
+  },
+  {
+   "headline": "BITCOIN CRASHES 15%, THEN REBOUNDS",
+   "label": "-15%",
+   "lat": 40.7,
+   "lon": -74.0,
+   "n": 2,
+   "region": "MARKETS",
+   "scene": "bitcoin",
+   "source": "The Block; CoinDesk; Bernstein",
+   "status": "CONFIRMED",
+   "summary": "Bitcoin plunges from $60,177 to $50,730, its lowest since 2024, on the NSA-led post-quantum warning, then snaps back.",
+   "topic": "Crypto"
+  },
+  {
+   "headline": "M4.0 QUAKE RATTLES LOS ANGELES",
+   "label": "4.0",
+   "lat": 34.0,
+   "lon": -118.5,
+   "n": 3,
+   "region": "NORTH AMERICA",
+   "scene": "quake",
+   "source": "USGS; USA Today",
+   "status": "CONFIRMED",
+   "summary": "A magnitude 4.0 earthquake strikes off Manhattan Beach at 12:05 PST, depth 7.5 miles, with a 2.5 aftershock.",
+   "topic": "QUAKE"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Bitcoin intraday crash, $60,177 to $50,730",
+   "v": "-15%"
+  },
+  {
+   "label": "crypto liquidated; 247,000 traders wiped out",
+   "v": "$2BN"
+  },
+  {
+   "label": "Los Angeles quake magnitude; 2.5 aftershock",
+   "v": "4.0"
+  },
+  {
+   "label": "Rajya Sabha vote for women's reservation bills",
+   "v": "177-65"
+  },
+  {
+   "label": "Nepal's official August flood death toll",
+   "v": "5,366"
+  },
+  {
+   "label": "vessels redirected by the Hormuz blockade",
+   "v": "163"
+  }
+ ],
+ "short_date": "FRIDAY 4 DECEMBER",
+ "subhead": "Huang admits chips smuggled to China  ·  Bitcoin crashes 15%, then rebounds  ·  M4.0 quake rattles Los Angeles",
+ "timeline": [
+  {
+   "utc": "19:37",
+   "label": "Trump calls Nobel \"politically controlled\""
+  },
+  {
+   "utc": "20:05",
+   "label": "M4.0 quake off Manhattan Beach, Los Angeles"
+  },
+  {
+   "utc": "20:09",
+   "label": "Vatican: \"many\" nuns, friars abused"
+  },
+  {
+   "utc": "20:19",
+   "label": "Huang admits chips are smuggled to China"
+  },
+  {
+   "utc": "21:00",
+   "label": "US markets close mixed; Dow win streak ends"
+  }
+ ]
+}
